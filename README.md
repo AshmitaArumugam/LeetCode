@@ -408,6 +408,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/AshmitaArumugam/LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AshmitaArumugam/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/AshmitaArumugam/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AshmitaArumugam/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -547,4 +548,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/AshmitaArumugam/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AshmitaArumugam/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
