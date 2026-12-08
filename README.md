@@ -132,6 +132,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AshmitaArumugam/LeetCode/tree/master/0002-add-two-numbers) |
+| [0223-rectangle-area](https://github.com/AshmitaArumugam/LeetCode/tree/master/0223-rectangle-area) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/AshmitaArumugam/LeetCode/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -526,6 +527,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/AshmitaArumugam/LeetCode/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/AshmitaArumugam/LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Heap (Priority Queue)
