@@ -439,11 +439,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/AshmitaArumugam/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [1267-count-servers-that-communicate](https://github.com/AshmitaArumugam/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [1603-design-parking-system](https://github.com/AshmitaArumugam/LeetCode/tree/master/1603-design-parking-system) |
 | [2029-stone-game-ix](https://github.com/AshmitaArumugam/LeetCode/tree/master/2029-stone-game-ix) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/AshmitaArumugam/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Simulation
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/AshmitaArumugam/LeetCode/tree/master/1603-design-parking-system) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AshmitaArumugam/LeetCode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AshmitaArumugam/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AshmitaArumugam/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -607,6 +609,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/AshmitaArumugam/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
+| [1603-design-parking-system](https://github.com/AshmitaArumugam/LeetCode/tree/master/1603-design-parking-system) |
 ## Interactive
 |  |
 | ------- |
