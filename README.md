@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/AshmitaArumugam/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/AshmitaArumugam/LeetCode/tree/master/0486-predict-the-winner) |
+| [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/AshmitaArumugam/LeetCode/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/AshmitaArumugam/LeetCode/tree/master/0877-stone-game) |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0205-isomorphic-strings](https://github.com/AshmitaArumugam/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AshmitaArumugam/LeetCode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/AshmitaArumugam/LeetCode/tree/master/0451-sort-characters-by-frequency) |
+| [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [1096-brace-expansion-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AshmitaArumugam/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AshmitaArumugam/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
@@ -492,6 +494,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0206-reverse-linked-list](https://github.com/AshmitaArumugam/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AshmitaArumugam/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/AshmitaArumugam/LeetCode/tree/master/0328-odd-even-linked-list) |
+| [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/AshmitaArumugam/LeetCode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Matrix
 |  |
@@ -608,6 +611,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [1357-apply-discount-every-n-orders](https://github.com/AshmitaArumugam/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1603-design-parking-system](https://github.com/AshmitaArumugam/LeetCode/tree/master/1603-design-parking-system) |
 ## Interactive
@@ -650,4 +654,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/AshmitaArumugam/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
