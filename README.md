@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/AshmitaArumugam/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AshmitaArumugam/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0136-single-number) |
+| [0303-range-sum-query-immutable](https://github.com/AshmitaArumugam/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/AshmitaArumugam/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/AshmitaArumugam/LeetCode/tree/master/0486-predict-the-winner) |
@@ -395,6 +396,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/AshmitaArumugam/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/AshmitaArumugam/LeetCode/tree/master/0724-find-pivot-index) |
 | [1140-stone-game-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/1140-stone-game-ii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AshmitaArumugam/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -625,6 +627,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/AshmitaArumugam/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0706-design-hashmap) |
 | [1357-apply-discount-every-n-orders](https://github.com/AshmitaArumugam/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
