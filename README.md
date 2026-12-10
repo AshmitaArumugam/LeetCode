@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/AshmitaArumugam/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/AshmitaArumugam/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AshmitaArumugam/LeetCode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/AshmitaArumugam/LeetCode/tree/master/0451-sort-characters-by-frequency) |
@@ -149,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0007-reverse-integer](https://github.com/AshmitaArumugam/LeetCode/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/AshmitaArumugam/LeetCode/tree/master/0050-powx-n) |
 | [0172-factorial-trailing-zeroes](https://github.com/AshmitaArumugam/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
+| [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/AshmitaArumugam/LeetCode/tree/master/0223-rectangle-area) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/AshmitaArumugam/LeetCode/tree/master/0486-predict-the-winner) |
@@ -388,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/AshmitaArumugam/LeetCode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AshmitaArumugam/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AshmitaArumugam/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AshmitaArumugam/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AshmitaArumugam/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/AshmitaArumugam/LeetCode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -677,4 +680,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0705-design-hashset](https://github.com/AshmitaArumugam/LeetCode/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0706-design-hashmap) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
