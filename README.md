@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/AshmitaArumugam/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AshmitaArumugam/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0136-single-number) |
+| [0189-rotate-array](https://github.com/AshmitaArumugam/LeetCode/tree/master/0189-rotate-array) |
 | [0303-range-sum-query-immutable](https://github.com/AshmitaArumugam/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/AshmitaArumugam/LeetCode/tree/master/0485-max-consecutive-ones) |
@@ -154,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0007-reverse-integer](https://github.com/AshmitaArumugam/LeetCode/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/AshmitaArumugam/LeetCode/tree/master/0050-powx-n) |
 | [0172-factorial-trailing-zeroes](https://github.com/AshmitaArumugam/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/AshmitaArumugam/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/AshmitaArumugam/LeetCode/tree/master/0223-rectangle-area) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -401,6 +403,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AshmitaArumugam/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0125-valid-palindrome](https://github.com/AshmitaArumugam/LeetCode/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AshmitaArumugam/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/AshmitaArumugam/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AshmitaArumugam/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/AshmitaArumugam/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
