@@ -165,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/AshmitaArumugam/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/AshmitaArumugam/LeetCode/tree/master/0202-happy-number) |
 | [0223-rectangle-area](https://github.com/AshmitaArumugam/LeetCode/tree/master/0223-rectangle-area) |
+| [0319-bulb-switcher](https://github.com/AshmitaArumugam/LeetCode/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/AshmitaArumugam/LeetCode/tree/master/0486-predict-the-winner) |
 | [0836-rectangle-overlap](https://github.com/AshmitaArumugam/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -739,4 +740,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/AshmitaArumugam/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AshmitaArumugam/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
