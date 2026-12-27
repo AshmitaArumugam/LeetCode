@@ -186,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1872-stone-game-viii](https://github.com/AshmitaArumugam/LeetCode/tree/master/1872-stone-game-viii) |
 | [1903-largest-odd-number-in-string](https://github.com/AshmitaArumugam/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/AshmitaArumugam/LeetCode/tree/master/1927-sum-game) |
+| [1952-three-divisors](https://github.com/AshmitaArumugam/LeetCode/tree/master/1952-three-divisors) |
 | [2029-stone-game-ix](https://github.com/AshmitaArumugam/LeetCode/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/AshmitaArumugam/LeetCode/tree/master/2409-count-days-spent-together) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AshmitaArumugam/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
@@ -323,6 +324,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/AshmitaArumugam/LeetCode/tree/master/1952-three-divisors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AshmitaArumugam/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/AshmitaArumugam/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AshmitaArumugam/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
@@ -422,6 +424,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AshmitaArumugam/LeetCode/tree/master/1201-ugly-number-iii) |
+| [1952-three-divisors](https://github.com/AshmitaArumugam/LeetCode/tree/master/1952-three-divisors) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/AshmitaArumugam/LeetCode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
@@ -755,4 +758,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AshmitaArumugam/LeetCode/tree/master/0319-bulb-switcher) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/AshmitaArumugam/LeetCode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/AshmitaArumugam/LeetCode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
