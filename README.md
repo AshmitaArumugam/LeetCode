@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/AshmitaArumugam/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AshmitaArumugam/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AshmitaArumugam/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -455,6 +456,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2256-minimum-average-difference](https://github.com/AshmitaArumugam/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/AshmitaArumugam/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AshmitaArumugam/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/AshmitaArumugam/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Nim Game
 |  |
 | ------- |
